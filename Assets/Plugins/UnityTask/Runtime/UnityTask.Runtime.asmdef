@@ -1,0 +1,9 @@
+{
+	"name": "UnityTask.Runtime",
+	"rootNameSpace": "UTask",
+	"includePlatforms": [],
+	"excludePlatforms": [],
+	"references": [],
+	"autoReferenced": true,
+	"allowUnsafeCode": true
+}

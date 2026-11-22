@@ -1,0 +1,8 @@
+{
+	"name": "UnityTask.Editor",
+	"rootNameSpace": "UTask.Editor",
+	"references": ["UTask"],
+	"includePlatforms": ["Editor"],
+	"excludePlatform": [],
+	"autoReferenced": true
+}
